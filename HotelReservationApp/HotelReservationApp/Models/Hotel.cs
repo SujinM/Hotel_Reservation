@@ -8,5 +8,11 @@ namespace HotelReservationApp.Models
 {
     class Hotel
     {
+        private readonly ReservationBook _reservationBook;
+
+        public Hotel()
+        {
+            _reservationBook= new ReservationBook();
+        }
     }
 }
